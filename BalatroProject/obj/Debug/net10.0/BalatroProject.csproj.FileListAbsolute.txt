@@ -1,0 +1,16 @@
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\bin\Debug\net10.0\BalatroProject.exe
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\bin\Debug\net10.0\BalatroProject.deps.json
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\bin\Debug\net10.0\BalatroProject.runtimeconfig.json
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\bin\Debug\net10.0\BalatroProject.runtimeconfig.dev.json
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\bin\Debug\net10.0\BalatroProject.dll
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\bin\Debug\net10.0\BalatroProject.pdb
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroProject.AssemblyInfoInputs.cache
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroProject.AssemblyInfo.cs
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroProject.csproj.CoreCompileInputs.cache
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroProject.dll
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\refint\BalatroProject.dll
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroProject.pdb
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroProject.genruntimeconfig.cache
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\ref\BalatroProject.dll
+C:\Users\PrimeUser\Documents\School\SchoolTCR\ICT\2ndPeriode6\BalatroProject\BalatroProject\obj\Debug\net10.0\BalatroP.4F7DFE72.Up2Date
