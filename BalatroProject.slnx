@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="BalatroProject/BalatroProject.csproj" />
+  <Project Path="TestProject1/TestProject1.csproj" Id="fe409117-42a9-4cea-a3c4-cb50633e389a" />
 </Solution>

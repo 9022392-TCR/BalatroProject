@@ -4,11 +4,11 @@ using System.Text;
 
 namespace BalatroProject
 {
-    enum Suit
+    public enum Suit
     {
-        HEART,
-        CLUB,
-        DIAMOND,
-        SPADE
+        HEARTS,
+        CLUBS,
+        DIAMONDS,
+        SPADES
     }
 }
